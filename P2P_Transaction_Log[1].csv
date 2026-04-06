@@ -1,0 +1,108 @@
+Doc_Number,Txn_Type,T_Code,Document_Date,Vendor,Material,Plant,Quantity,UOM,Net_Value_INR,GR_Status,IR_Status,Posted_By,Final_Status
+4500000101,Purchase Order,ME21N,07.07.2023,TCS Procurement,Stationery and Supplies,IN01,25,BOX,1105974,Pending,Pending,MUSHARRAF.RAZA,OPEN
+5000000201,Goods Receipt,MIGO,10.07.2023,IBM India,Servers – PowerEdge R750,IN01,40,EA,1417023,GR Done,Pending,MUSHARRAF.RAZA,GR DONE
+5105600301,Invoice Verification,MIRO,11.07.2023,Siemens India,Servers – PowerEdge R750,IN01,23,LIC,1020412,GR Done,IR Posted,MUSHARRAF.RAZA,CLOSED
+5105600302,Invoice Verification,MIRO,14.07.2023,TCS Procurement,UPS Systems – 10KVA,IN01,9,BOX,732243,GR Done,IR Posted,MUSHARRAF.RAZA,CLOSED
+5000000202,Goods Receipt,MIGO,16.07.2023,HP India,Software Licenses – SAP,IN01,41,EA,607348,GR Done,Pending,MUSHARRAF.RAZA,GR DONE
+4500000102,Purchase Order,ME21N,17.07.2023,Infosys BPO Ltd.,Printers – LaserJet,IN01,13,BOX,864425,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000103,Purchase Order,ME21N,21.07.2023,TCS Procurement,Printers – LaserJet,IN01,33,BOX,1032562,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000104,Purchase Order,ME21N,25.07.2023,HCL Technologies,Software Licenses – SAP,IN01,9,BOX,97904,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000105,Purchase Order,ME21N,26.07.2023,IBM India,Network Switches,IN01,50,LIC,757409,Pending,Pending,MUSHARRAF.RAZA,OPEN
+5105600303,Invoice Verification,MIRO,27.07.2023,Dell India Pvt.,Office Furniture,IN01,50,BOX,223311,GR Done,IR Posted,MUSHARRAF.RAZA,CLOSED
+5105600304,Invoice Verification,MIRO,29.07.2023,HCL Technologies,Servers – PowerEdge R750,IN01,17,EA,322601,GR Done,IR Posted,MUSHARRAF.RAZA,CLOSED
+4500000106,Purchase Order,ME21N,01.08.2023,Dell India Pvt.,Network Switches,IN01,32,EA,1102009,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000107,Purchase Order,ME21N,05.08.2023,Infosys BPO Ltd.,UPS Systems – 10KVA,IN01,31,SET,1111287,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000108,Purchase Order,ME21N,09.08.2023,Wipro IT Services,Software Licenses – SAP,IN01,46,BOX,1098441,Pending,Pending,MUSHARRAF.RAZA,OPEN
+5000000203,Goods Receipt,MIGO,13.08.2023,HP India,Stationery and Supplies,IN01,11,SET,974106,GR Done,Pending,MUSHARRAF.RAZA,GR DONE
+1000010001,Purchase Requisition,ME51N,15.08.2023,HP India,UPS Systems – 10KVA,IN01,10,LIC,443324,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000109,Purchase Order,ME21N,17.08.2023,TCS Procurement,Servers – PowerEdge R750,IN01,8,LIC,980417,Pending,Pending,MUSHARRAF.RAZA,OPEN
+5000000204,Goods Receipt,MIGO,20.08.2023,Amazon Business,UPS Systems – 10KVA,IN01,5,BOX,1379625,GR Done,Pending,MUSHARRAF.RAZA,GR DONE
+1000010002,Purchase Requisition,ME51N,23.08.2023,HP India,Network Switches,IN01,14,LIC,685546,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000110,Purchase Order,ME21N,26.08.2023,TCS Procurement,Printers – LaserJet,IN01,19,SET,1037660,Pending,Pending,MUSHARRAF.RAZA,OPEN
+1000010003,Purchase Requisition,ME51N,30.08.2023,Wipro IT Services,Desktops – ThinkCentre,IN01,34,LIC,430393,Pending,Pending,MUSHARRAF.RAZA,OPEN
+1000010004,Purchase Requisition,ME51N,31.08.2023,HP India,CCTV Cameras,IN01,24,BOX,361323,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000111,Purchase Order,ME21N,04.09.2023,Infosys BPO Ltd.,Desktops – ThinkCentre,IN01,25,LIC,642976,Pending,Pending,MUSHARRAF.RAZA,OPEN
+1000010005,Purchase Requisition,ME51N,08.09.2023,HP India,Software Licenses – SAP,IN01,33,EA,419437,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000112,Purchase Order,ME21N,09.09.2023,IBM India,Printers – LaserJet,IN01,34,EA,289093,Pending,Pending,MUSHARRAF.RAZA,OPEN
+5000000205,Goods Receipt,MIGO,11.09.2023,Dell India Pvt.,Stationery and Supplies,IN01,37,EA,1163225,GR Done,Pending,MUSHARRAF.RAZA,GR DONE
+5105600305,Invoice Verification,MIRO,13.09.2023,TCS Procurement,CCTV Cameras,IN01,44,SET,977087,GR Done,IR Posted,MUSHARRAF.RAZA,CLOSED
+4500000113,Purchase Order,ME21N,14.09.2023,Amazon Business,IT Hardware – Laptops,IN01,46,LIC,408852,Pending,Pending,MUSHARRAF.RAZA,OPEN
+1000010006,Purchase Requisition,ME51N,16.09.2023,Wipro IT Services,UPS Systems – 10KVA,IN01,46,BOX,376875,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000114,Purchase Order,ME21N,17.09.2023,TCS Procurement,Servers – PowerEdge R750,IN01,15,EA,242185,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000115,Purchase Order,ME21N,18.09.2023,HP India,Printers – LaserJet,IN01,38,SET,950334,Pending,Pending,MUSHARRAF.RAZA,OPEN
+1000010007,Purchase Requisition,ME51N,20.09.2023,Lenovo India,Office Furniture,IN01,35,LIC,1115069,Pending,Pending,MUSHARRAF.RAZA,OPEN
+1000010008,Purchase Requisition,ME51N,23.09.2023,Infosys BPO Ltd.,UPS Systems – 10KVA,IN01,6,EA,644337,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000116,Purchase Order,ME21N,26.09.2023,Infosys BPO Ltd.,Servers – PowerEdge R750,IN01,50,BOX,596238,Pending,Pending,MUSHARRAF.RAZA,OPEN
+5000000206,Goods Receipt,MIGO,29.09.2023,Dell India Pvt.,Printers – LaserJet,IN01,26,EA,1463043,GR Done,Pending,MUSHARRAF.RAZA,GR DONE
+4500000117,Purchase Order,ME21N,02.10.2023,Lenovo India,IT Hardware – Laptops,IN01,4,LIC,375555,Pending,Pending,MUSHARRAF.RAZA,OPEN
+5000000207,Goods Receipt,MIGO,04.10.2023,TCS Procurement,Network Switches,IN01,47,SET,927430,GR Done,Pending,MUSHARRAF.RAZA,GR DONE
+5105600306,Invoice Verification,MIRO,05.10.2023,Infosys BPO Ltd.,IT Hardware – Laptops,IN01,39,LIC,861145,GR Done,IR Posted,MUSHARRAF.RAZA,CLOSED
+4500000118,Purchase Order,ME21N,06.10.2023,HP India,Printers – LaserJet,IN01,30,EA,645855,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000119,Purchase Order,ME21N,09.10.2023,Siemens India,Printers – LaserJet,IN01,19,BOX,264703,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000120,Purchase Order,ME21N,11.10.2023,Siemens India,Office Furniture,IN01,10,EA,117214,Pending,Pending,MUSHARRAF.RAZA,OPEN
+5105600307,Invoice Verification,MIRO,13.10.2023,Lenovo India,Software Licenses – SAP,IN01,43,LIC,423452,GR Done,IR Posted,MUSHARRAF.RAZA,CLOSED
+4500000121,Purchase Order,ME21N,15.10.2023,TCS Procurement,Servers – PowerEdge R750,IN01,1,EA,154347,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000122,Purchase Order,ME21N,16.10.2023,TCS Procurement,Stationery and Supplies,IN01,33,SET,1449190,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000123,Purchase Order,ME21N,17.10.2023,Dell India Pvt.,CCTV Cameras,IN01,22,LIC,712998,Pending,Pending,MUSHARRAF.RAZA,OPEN
+1000010009,Purchase Requisition,ME51N,20.10.2023,Infosys BPO Ltd.,IT Hardware – Laptops,IN01,6,SET,416642,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000124,Purchase Order,ME21N,23.10.2023,HCL Technologies,Office Furniture,IN01,36,BOX,310214,Pending,Pending,MUSHARRAF.RAZA,OPEN
+5000000208,Goods Receipt,MIGO,25.10.2023,HCL Technologies,Servers – PowerEdge R750,IN01,7,LIC,1205156,GR Done,Pending,MUSHARRAF.RAZA,GR DONE
+4500000125,Purchase Order,ME21N,28.10.2023,Dell India Pvt.,UPS Systems – 10KVA,IN01,14,EA,294599,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000126,Purchase Order,ME21N,01.11.2023,HCL Technologies,IT Hardware – Laptops,IN01,40,LIC,1113524,Pending,Pending,MUSHARRAF.RAZA,OPEN
+1000010010,Purchase Requisition,ME51N,03.11.2023,Lenovo India,Servers – PowerEdge R750,IN01,24,EA,591107,Pending,Pending,MUSHARRAF.RAZA,OPEN
+5105600308,Invoice Verification,MIRO,06.11.2023,Infosys BPO Ltd.,UPS Systems – 10KVA,IN01,1,BOX,643378,GR Done,IR Posted,MUSHARRAF.RAZA,CLOSED
+4500000127,Purchase Order,ME21N,10.11.2023,Siemens India,UPS Systems – 10KVA,IN01,20,EA,97826,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000128,Purchase Order,ME21N,12.11.2023,Infosys BPO Ltd.,Network Switches,IN01,2,BOX,928136,Pending,Pending,MUSHARRAF.RAZA,OPEN
+5105600309,Invoice Verification,MIRO,14.11.2023,Dell India Pvt.,UPS Systems – 10KVA,IN01,40,BOX,223042,GR Done,IR Posted,MUSHARRAF.RAZA,CLOSED
+5105600310,Invoice Verification,MIRO,18.11.2023,Amazon Business,Network Switches,IN01,2,SET,78430,GR Done,IR Posted,MUSHARRAF.RAZA,CLOSED
+5000000209,Goods Receipt,MIGO,19.11.2023,Dell India Pvt.,IT Hardware – Laptops,IN01,50,EA,1463283,GR Done,Pending,MUSHARRAF.RAZA,GR DONE
+1000010011,Purchase Requisition,ME51N,21.11.2023,Infosys BPO Ltd.,Desktops – ThinkCentre,IN01,47,EA,1082188,Pending,Pending,MUSHARRAF.RAZA,OPEN
+1000010012,Purchase Requisition,ME51N,25.11.2023,Amazon Business,Network Switches,IN01,22,EA,70380,Pending,Pending,MUSHARRAF.RAZA,OPEN
+5000000210,Goods Receipt,MIGO,28.11.2023,Wipro IT Services,CCTV Cameras,IN01,43,EA,1352709,GR Done,Pending,MUSHARRAF.RAZA,GR DONE
+1000010013,Purchase Requisition,ME51N,30.11.2023,TCS Procurement,UPS Systems – 10KVA,IN01,16,BOX,824758,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000129,Purchase Order,ME21N,01.12.2023,HP India,Network Switches,IN01,46,EA,181512,Pending,Pending,MUSHARRAF.RAZA,OPEN
+5000000211,Goods Receipt,MIGO,02.12.2023,TCS Procurement,Servers – PowerEdge R750,IN01,38,SET,1014489,GR Done,Pending,MUSHARRAF.RAZA,GR DONE
+5000000212,Goods Receipt,MIGO,04.12.2023,Siemens India,IT Hardware – Laptops,IN01,3,SET,218227,GR Done,Pending,MUSHARRAF.RAZA,GR DONE
+5105600311,Invoice Verification,MIRO,08.12.2023,HCL Technologies,Software Licenses – SAP,IN01,38,LIC,1218427,GR Done,IR Posted,MUSHARRAF.RAZA,CLOSED
+5105600312,Invoice Verification,MIRO,10.12.2023,IBM India,CCTV Cameras,IN01,37,LIC,466495,GR Done,IR Posted,MUSHARRAF.RAZA,CLOSED
+4500000130,Purchase Order,ME21N,12.12.2023,TCS Procurement,Servers – PowerEdge R750,IN01,3,LIC,770911,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000131,Purchase Order,ME21N,13.12.2023,IBM India,CCTV Cameras,IN01,30,BOX,964035,Pending,Pending,MUSHARRAF.RAZA,OPEN
+5000000213,Goods Receipt,MIGO,14.12.2023,Siemens India,IT Hardware – Laptops,IN01,20,EA,799750,GR Done,Pending,MUSHARRAF.RAZA,GR DONE
+4500000132,Purchase Order,ME21N,17.12.2023,TCS Procurement,Servers – PowerEdge R750,IN01,50,LIC,1296651,Pending,Pending,MUSHARRAF.RAZA,OPEN
+1000010014,Purchase Requisition,ME51N,18.12.2023,IBM India,CCTV Cameras,IN01,47,LIC,168297,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000133,Purchase Order,ME21N,21.12.2023,TCS Procurement,Servers – PowerEdge R750,IN01,12,EA,1101429,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000134,Purchase Order,ME21N,25.12.2023,Infosys BPO Ltd.,Network Switches,IN01,13,EA,1043165,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000135,Purchase Order,ME21N,29.12.2023,Siemens India,Printers – LaserJet,IN01,18,LIC,168033,Pending,Pending,MUSHARRAF.RAZA,OPEN
+1000010015,Purchase Requisition,ME51N,30.12.2023,Amazon Business,Office Furniture,IN01,19,BOX,695741,Pending,Pending,MUSHARRAF.RAZA,OPEN
+5000000214,Goods Receipt,MIGO,01.01.2024,TCS Procurement,Desktops – ThinkCentre,IN01,32,SET,1452123,GR Done,Pending,MUSHARRAF.RAZA,GR DONE
+4500000136,Purchase Order,ME21N,02.01.2024,Wipro IT Services,Office Furniture,IN01,14,LIC,1089295,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000137,Purchase Order,ME21N,06.01.2024,Siemens India,Desktops – ThinkCentre,IN01,10,SET,1429790,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000138,Purchase Order,ME21N,09.01.2024,HP India,Stationery and Supplies,IN01,5,EA,347111,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000139,Purchase Order,ME21N,10.01.2024,Siemens India,Office Furniture,IN01,37,EA,1057777,Pending,Pending,MUSHARRAF.RAZA,OPEN
+5105600313,Invoice Verification,MIRO,11.01.2024,Dell India Pvt.,IT Hardware – Laptops,IN01,7,SET,130858,GR Done,IR Posted,MUSHARRAF.RAZA,CLOSED
+1000010016,Purchase Requisition,ME51N,12.01.2024,TCS Procurement,Network Switches,IN01,43,EA,327152,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000140,Purchase Order,ME21N,13.01.2024,Wipro IT Services,Office Furniture,IN01,25,EA,1196035,Pending,Pending,MUSHARRAF.RAZA,OPEN
+5105600314,Invoice Verification,MIRO,16.01.2024,Lenovo India,Office Furniture,IN01,17,BOX,701982,GR Done,IR Posted,MUSHARRAF.RAZA,CLOSED
+5000000215,Goods Receipt,MIGO,19.01.2024,TCS Procurement,Office Furniture,IN01,27,EA,575968,GR Done,Pending,MUSHARRAF.RAZA,GR DONE
+1000010017,Purchase Requisition,ME51N,20.01.2024,HP India,CCTV Cameras,IN01,48,EA,1144638,Pending,Pending,MUSHARRAF.RAZA,OPEN
+5105600315,Invoice Verification,MIRO,23.01.2024,TCS Procurement,UPS Systems – 10KVA,IN01,22,SET,731464,GR Done,IR Posted,MUSHARRAF.RAZA,CLOSED
+5000000216,Goods Receipt,MIGO,24.01.2024,Lenovo India,Network Switches,IN01,6,SET,1040104,GR Done,Pending,MUSHARRAF.RAZA,GR DONE
+4500000141,Purchase Order,ME21N,25.01.2024,HCL Technologies,Servers – PowerEdge R750,IN01,9,EA,1486956,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000142,Purchase Order,ME21N,27.01.2024,HCL Technologies,IT Hardware – Laptops,IN01,9,LIC,293594,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000143,Purchase Order,ME21N,29.01.2024,IBM India,IT Hardware – Laptops,IN01,14,EA,737408,Pending,Pending,MUSHARRAF.RAZA,OPEN
+1000010018,Purchase Requisition,ME51N,30.01.2024,TCS Procurement,IT Hardware – Laptops,IN01,32,LIC,333120,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000144,Purchase Order,ME21N,01.02.2024,Amazon Business,Network Switches,IN01,30,BOX,1224062,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000145,Purchase Order,ME21N,02.02.2024,TCS Procurement,IT Hardware – Laptops,IN01,21,SET,193300,Pending,Pending,MUSHARRAF.RAZA,OPEN
+5000000217,Goods Receipt,MIGO,04.02.2024,Amazon Business,UPS Systems – 10KVA,IN01,28,SET,1196653,GR Done,Pending,MUSHARRAF.RAZA,GR DONE
+4500000146,Purchase Order,ME21N,07.02.2024,Wipro IT Services,Office Furniture,IN01,37,LIC,703243,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000147,Purchase Order,ME21N,09.02.2024,Wipro IT Services,Printers – LaserJet,IN01,2,LIC,55866,Pending,Pending,MUSHARRAF.RAZA,OPEN
+1000010019,Purchase Requisition,ME51N,13.02.2024,HP India,IT Hardware – Laptops,IN01,22,LIC,1451538,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000148,Purchase Order,ME21N,16.02.2024,Amazon Business,Desktops – ThinkCentre,IN01,4,LIC,363327,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000149,Purchase Order,ME21N,17.02.2024,Dell India Pvt.,Servers – PowerEdge R750,IN01,31,BOX,259587,Pending,Pending,MUSHARRAF.RAZA,OPEN
+1000010020,Purchase Requisition,ME51N,21.02.2024,Lenovo India,Network Switches,IN01,15,SET,1314071,Pending,Pending,MUSHARRAF.RAZA,OPEN
+5000000218,Goods Receipt,MIGO,22.02.2024,HP India,Office Furniture,IN01,19,EA,1448855,GR Done,Pending,MUSHARRAF.RAZA,GR DONE
+1000010021,Purchase Requisition,ME51N,24.02.2024,TCS Procurement,Stationery and Supplies,IN01,36,EA,480324,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000150,Purchase Order,ME21N,26.02.2024,Wipro IT Services,UPS Systems – 10KVA,IN01,26,SET,1349647,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000151,Purchase Order,ME21N,28.02.2024,HP India,Stationery and Supplies,IN01,14,LIC,226858,Pending,Pending,MUSHARRAF.RAZA,OPEN
+1000010022,Purchase Requisition,ME51N,01.03.2024,HP India,Software Licenses – SAP,IN01,26,SET,1479301,Pending,Pending,MUSHARRAF.RAZA,OPEN
+4500000152,Purchase Order,ME21N,02.03.2024,IBM India,Printers – LaserJet,IN01,33,EA,1227960,Pending,Pending,MUSHARRAF.RAZA,OPEN
